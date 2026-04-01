@@ -7,6 +7,7 @@ Simple Python program to evaluate password strength based on length and characte
 - Checks for minimum length (8 characters)
 - Checks for uppercase letters
 - Checks for lowercase letters
+- channge
 - Checks for digits
 - Checks for special characters from `@$!%*?&`
 - Returns `Weak ❌`, `Medium ⚠️`, or `Strong ✅`
