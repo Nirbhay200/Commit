@@ -50,6 +50,6 @@ This project is open for personal use and practice.
   - Numeric digits
   - Special characters
 - Provides categorized output:
-  - Weak ❌
-  - Medium ⚠️
-  - Strong ✅
+  - Weak 
+  - Medium 
+  - Strong 
