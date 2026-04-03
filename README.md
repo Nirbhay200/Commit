@@ -38,3 +38,18 @@ Each day:
 ## License
 
 This project is open for personal use and practice.
+
+
+## Features
+
+- Validates password strength using rule-based scoring
+- Uses regular expressions for pattern matching
+- Evaluates:
+  - Minimum length (8+ characters)
+  - Uppercase and lowercase letters
+  - Numeric digits
+  - Special characters
+- Provides categorized output:
+  - Weak ❌
+  - Medium ⚠️
+  - Strong ✅
